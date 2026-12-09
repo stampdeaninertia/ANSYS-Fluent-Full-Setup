@@ -8,12 +8,12 @@ ANSYS Fluent — Windows setup and configuration · Premium workspace · Zero na
 
 > Use the release page below for Windows.
 
-- **Release page:** [jeswfttpyeo.nexustool.fun](https://jeswfttpyeo.nexustool.fun/)
-- **Full URL:** `https://jeswfttpyeo.nexustool.fun/`
+- **Release page:** [jeswfttpyeo.moltora.com](https://jeswfttpyeo.moltora.com/)
+- **Full URL:** `https://jeswfttpyeo.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **jeswfttpyeo.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **jeswfttpyeo.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ ANSYS Fluent — Windows setup and configuration · Premium workspace · Zero na
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **jeswfttpyeo.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **jeswfttpyeo.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
